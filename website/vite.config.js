@@ -10,4 +10,9 @@ export default defineConfig({
     emptyOutDir: true,
   },
   assetsInclude: ['**/*.md'],
+  server: {
+    fs: {
+      allow: ['..'],
+    },
+  },
 })
