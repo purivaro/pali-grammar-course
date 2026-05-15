@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F0E9D6"/>
+    </linearGradient>
+    <pattern id="dots" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#D4A04F" opacity="0.25"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+
+  <rect x="40" y="40" width="1120" height="550" fill="none" stroke="#D9CFB7" stroke-width="2" rx="8"/>
+  <rect x="48" y="48" width="1104" height="534" fill="none" stroke="#D4A04F" stroke-width="1" rx="4"/>
+
+  <g transform="translate(110, 230)">
+    <circle cx="80" cy="80" r="74" fill="#FAF7F0" stroke="#7A2E1F" stroke-width="4"/>
+    <g fill="none" stroke="#D4A04F" stroke-width="6" stroke-linecap="round">
+      <circle cx="80" cy="80" r="36"/>
+      <line x1="80" y1="20" x2="80" y2="140"/>
+      <line x1="20" y1="80" x2="140" y2="80"/>
+      <line x1="38" y1="38" x2="122" y2="122"/>
+      <line x1="122" y1="38" x2="38" y2="122"/>
+    </g>
+    <circle cx="80" cy="80" r="10" fill="#7A2E1F"/>
+  </g>
+
+  <text x="280" y="260" font-family="Georgia, 'Noto Serif', serif" font-size="36" fill="#7A2E1F" letter-spacing="8">COURSE SYLLABUS</text>
+  <text x="280" y="350" font-family="Georgia, 'Noto Serif', serif" font-weight="700" font-size="76" fill="#2C2416">คอร์สสอนไวยากรณ์</text>
+  <text x="280" y="430" font-family="Georgia, 'Noto Serif', serif" font-weight="700" font-size="76" fill="#2C2416">ภาษาบาลี</text>
+
+  <line x1="280" y1="470" x2="380" y2="470" stroke="#D4A04F" stroke-width="3"/>
+
+  <text x="280" y="515" font-family="'Noto Serif', Georgia, serif" font-style="italic" font-size="28" fill="#6B5D45">Pāli Grammar — 12 บทเรียน สำหรับมือใหม่</text>
+
+  <text x="600" y="568" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="22" fill="#7A2E1F" opacity="0.7">สุวิชาโน ภวํ โหติ</text>
+</svg>
